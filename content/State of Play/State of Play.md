@@ -24,4 +24,4 @@ updated: 2026-12-02
 | 📰 **[[News and Rumors]]** | A dated log of what's happening. Confirmed news and rumours are kept apart and labelled: ✅ confirmed · 🟠 announced, not shown · 🟣 rumour. |
 
 > [!tip] Related
-> Armageddon tracks AI's broader future and keeps a one-page RSI summary: Armageddon › Recursive Self-Improvement. This vault holds the depth.
+> Armageddon tracks AI's broader future and keeps a one-page RSI summary: [Armageddon › Recursive Self-Improvement](https://roydsouza.github.io/armageddon/Taxonomy/Recursive-Self-Improvement). This vault holds the depth.

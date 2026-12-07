@@ -43,4 +43,4 @@ cssclasses: [dashboard]
 [[Grading Rubric]] · [[Sources]]
 
 ## 🔗 Related vaults
-- **Armageddon**, AI's broader future (not yet published)
+- **Armageddon**, AI's broader future: [its RSI summary](https://roydsouza.github.io/armageddon/Taxonomy/Recursive-Self-Improvement)
