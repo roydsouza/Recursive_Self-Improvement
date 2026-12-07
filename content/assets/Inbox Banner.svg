@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <linearGradient id="bgInb" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060c18"/>
+      <stop offset="50%" stop-color="#0e1830"/>
+      <stop offset="100%" stop-color="#141838"/>
+    </linearGradient>
+    <radialGradient id="inbGlow" cx="82%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22"/>
+      <stop offset="60%" stop-color="#0e1830" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#060c18" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cardInb" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#142444"/>
+      <stop offset="100%" stop-color="#091326"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="360" rx="16" fill="url(#bgInb)"/>
+  <rect x="2" y="2" width="1196" height="356" rx="14" fill="none" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1.5"/>
+  <rect x="0" y="0" width="1200" height="360" rx="16" fill="url(#inbGlow)"/>
+
+  <g transform="translate(56, 36)">
+    <rect x="0" y="0" width="370" height="30" rx="6" fill="#0f223a" stroke="#38bdf8" stroke-width="1.2" stroke-opacity="0.8"/>
+    <circle cx="15" cy="15" r="4" fill="#38bdf8"/>
+    <text x="28" y="20" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif" font-size="14" font-weight="700" fill="#7dd3fc" letter-spacing="0.8">INTAKE · HUMAN &amp; SIBYL INBOX</text>
+  </g>
+
+  <text x="56" y="118" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif" font-size="44" font-weight="900" fill="#ffffff" letter-spacing="-0.5">Inbox</text>
+  <text x="58" y="156" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="22" font-weight="600" fill="#38bdf8">Quick Drop: Notes, Ideas &amp; Questions</text>
+  <text x="58" y="190" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="16" font-weight="400" fill="#94a3b8">Drop fresh notes and leads here to be processed and sorted into vault pages.</text>
+
+  <g transform="translate(58, 226)">
+    <g transform="translate(0, 0)">
+      <rect x="0" y="0" width="245" height="90" rx="10" fill="url(#cardInb)" stroke="#38bdf8" stroke-width="1.2" stroke-opacity="0.5"/>
+      <text x="18" y="30" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="15" font-weight="800" fill="#7dd3fc">CAPTURE BUFFER</text>
+      <text x="18" y="54" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="14" font-weight="500" fill="#e2e8f0">Quick Notes &amp; Queries</text>
+      <text x="18" y="74" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="14" font-weight="400" fill="#94a3b8">Unsorted Hypotheses</text>
+    </g>
+
+    <g transform="translate(265, 0)">
+      <rect x="0" y="0" width="250" height="90" rx="10" fill="url(#cardInb)" stroke="#34d399" stroke-width="1.2" stroke-opacity="0.5"/>
+      <text x="18" y="30" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="15" font-weight="800" fill="#6ee7b7">TRIAGE &amp; ROUTING</text>
+      <text x="18" y="54" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="14" font-weight="500" fill="#e2e8f0">Sorted into Taxonomy</text>
+      <text x="18" y="74" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="14" font-weight="400" fill="#94a3b8">Filing to State of Play / Lab</text>
+    </g>
+  </g>
+
+  <!-- Right Side: Tray Inbox Graphic -->
+  <g transform="translate(860, 180)">
+    <!-- Tray Box -->
+    <path d="M -70 -20 L -85 50 L 85 50 L 70 -20 L 35 -20 L 25 10 L -25 10 L -35 -20 Z" fill="#0e233d" stroke="#38bdf8" stroke-width="2.5" stroke-linejoin="round"/>
+
+    <!-- Document Slips Descending -->
+    <rect x="-45" y="-75" width="90" height="55" rx="6" fill="#143254" stroke="#7dd3fc" stroke-width="1.5" transform="rotate(-6)"/>
+    <rect x="-40" y="-60" width="85" height="55" rx="6" fill="#194068" stroke="#38bdf8" stroke-width="1.5" transform="rotate(4)"/>
+
+    <circle cx="0" cy="30" r="4" fill="#34d399"/>
+  </g>
+</svg>

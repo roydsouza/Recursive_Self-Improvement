@@ -1,0 +1,32 @@
+---
+title: "Key Players"
+type: tracker
+updated: 2026-11-26
+---
+
+[[index|Recursive Self-Improvement]] › [[State of Play]] › Key Players
+
+![[Key Players Banner.svg]]
+
+# 🏛️ Key Players
+
+> [!info] Verification note
+> Claims below are limited to linked public announcements and papers. Model and company claims are attributed; this is not an independent replication.
+
+> [!abstract] What this page tracks
+> The labs, institutes and companies pushing toward self-improving AI, what each has said publicly, and what each is visibly building.
+
+| Organisation | What they're doing toward RSI | Public statements (dated, linked) | Last checked |
+|---|---|---|---|
+| **Recursive Superintelligence (Recursive)** | Company describes its goal as self-improving AI, with AI research as an early target ([GV announcement](https://www.gv.com/news/recursive-superintelligence-self-improving-ai)) | GV announced a $650M round at a $4.65B valuation on 2026-05-13; co-founder and leadership details in the [announcement](https://www.gv.com/news/recursive-superintelligence-self-improving-ai). | 2026-10-31 |
+| **Google DeepMind / Google Research** | AlphaEvolve is an LLM-guided evolutionary coding agent. Google reports >50 open-problem experiments, a 4×4 complex matrix algorithm using 48 scalar multiplications, and 0.7% average worldwide compute recovery from a deployed scheduling heuristic ([DeepMind, 2025-05-14](https://deepmind.google/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/)). Google Research reports expert-guided lab validation in AML drug repurposing, liver fibrosis target discovery, and antimicrobial resistance mechanisms; no cystic-fibrosis validation is listed ([Google Research, 2025-02-19](https://research.google/blog/accelerating-scientific-breakthroughs-with-an-ai-co-scientist/)). Through September–November 2026 Google shipped the Gemini 4 family (Argon, Carbon, Hydrogen, Neon) and Gemini Robotics 2.5 ([blog index](https://deepmind.google/blog/)); on 2026-11-23 DeepMind reported Gemini 4 agent teams producing Lean-verified improvements to quantum algorithms — up to 12× on fusion-relevant simulations in the paper's rounding — with the Lean framework open-sourced ([paper](https://arxiv.org/abs/2611.09822), [blog](https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/)). | 2026-11-26 |
+| **Sakana AI** | AI Scientist is an open automated research pipeline. Sakana reports one v2 paper received reviewer scores above the workshop acceptance threshold, but it was withdrawn before publication and had no meta-review; do not describe it as accepted/published ([Sakana, 2025-03-12](https://sakana.ai/ai-scientist-first-publication/), [v2 paper](https://arxiv.org/abs/2504.08066)). | 2026-10-31 |
+| **OpenAI** | Codex is a cloud software engineering agent that works on coding tasks in parallel; OpenAI describes internal use of GPT-5 for reasoning about its RL codebase ([Codex announcement](https://openai.com/index/introducing-codex/), [GPT-5 for developers](https://openai.com/index/introducing-gpt-5-for-developers/)). Its November 2026 research-acceleration report measures its own loop: agent success on 2–4-hour research tasks rose 23%→46% without human intervention from March to October, and OpenAI's internal ECI frontier is reported rising 16.4 points per year since August 2025 ([report, 2026-11-18](https://openai.com/index/research-acceleration-jagged-frontier/)). GPT-6.2 Astra (2026-11-17) is assessed by OpenAI as its first externally released model to meet the High threshold for AI Self-improvement, with both GPT-6.2 models meeting the Critical cybersecurity threshold ([release](https://openai.com/index/introducing-gpt-6-2-astra-sol/)). These are company-reported measurements, not independent replications. | 2026-11-26 |
+| **Anthropic** | Anthropic describes Claude as supporting coding, research, and agentic work; Dario Amodei's “country of geniuses in a datacenter” is a forecast for powerful AI capabilities, not a claim that an automated research loop already exists ([Paris AI Summit statement](https://www.anthropic.com/news/paris-ai-summit)). The Anthropic Institute's *When AI builds itself* (updated 2026-09-18) states that as of May 2026 more than 80% of code merged into Anthropic's codebase was authored by Claude and that engineers on average ship 8× the code per quarter of 2021–2025 (company-reported, [page](https://www.anthropic.com/institute/recursive-self-improvement)). AI R&D acceleration is a key risk indicator in Anthropic's Responsible Scaling Policy; METR's independent high-access assessment (2026-11-05) estimates Anthropic's internal-benchmark (AECI) growth at about 1.9× the pre-October-2025 rate, attributes a majority of the acceleration to AI use, and notes Anthropic redacted much of the key evidence ([METR](https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/)). | 2026-11-26 |
+| **Meta** | MLGym and MLGym-Bench evaluate LLM agents on AI research tasks. The paper calls it the first Gym environment for ML tasks, not the first AI R&D benchmark; tested models mostly improved baselines through hyperparameter search and did not generate novel hypotheses or algorithms ([paper, 2025-02-20](https://arxiv.org/abs/2502.14499)). | 2026-10-31 |
+| **xAI** | At launch, xAI described Grok 4 as a reasoning model with native tool use and real-time search, and reported reinforcement-learning training at scale ([xAI, 2025-07-09](https://x.ai/news/grok-4)). The announcement does not establish “AI scientist” performance. | 2026-10-31 |
+| **Open-weight model labs** | Public technical releases include [DeepSeek-R1](https://api-docs.deepseek.com/news/news250120/), [Kimi K2](https://arxiv.org/abs/2507.20534), [GLM-4.6](https://z.ai/blog/glm-4.6), and [Qwen3](https://qwenlm.github.io/blog/qwen3/). Their own reports describe reasoning, tool-use, coding, or open-weight capabilities; these are not evidence that any has demonstrated closed-loop RSI. | 2026-10-31 |
+
+*Verification pass by Minerva (2026-10-31). The nightly scout can append claims only with dated source links; keep company claims attributed and separate demonstrated results from stated ambitions.*
+
+*Supplementary pass by Nemesis (2026-11-26): OpenAI, DeepMind and Anthropic rows refreshed for material since 2026-10-31, each item read at its linked source; company measurements stay attributed. Other rows not re-checked this pass.*

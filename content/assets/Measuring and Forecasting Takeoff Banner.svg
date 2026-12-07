@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <linearGradient id="bgTakeoff" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#14060e"/>
+      <stop offset="50%" stop-color="#240c18"/>
+      <stop offset="100%" stop-color="#0a1226"/>
+    </linearGradient>
+    <radialGradient id="takeoffGlow" cx="82%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#f43f5e" stop-opacity="0.22"/>
+      <stop offset="60%" stop-color="#240c18" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#14060e" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cardTakeoff" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#361022"/>
+      <stop offset="100%" stop-color="#1a0710"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="360" rx="16" fill="url(#bgTakeoff)"/>
+  <rect x="2" y="2" width="1196" height="356" rx="14" fill="none" stroke="#f43f5e" stroke-opacity="0.35" stroke-width="1.5"/>
+  <rect x="0" y="0" width="1200" height="360" rx="16" fill="url(#takeoffGlow)"/>
+
+  <g transform="translate(56, 36)">
+    <rect x="0" y="0" width="350" height="30" rx="6" fill="#2d0b1a" stroke="#f43f5e" stroke-width="1.2" stroke-opacity="0.8"/>
+    <circle cx="15" cy="15" r="4" fill="#f43f5e"/>
+    <text x="28" y="20" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif" font-size="14" font-weight="700" fill="#fecdd3" letter-spacing="0.8">RESEARCH TAXONOMY · FORECASTING</text>
+  </g>
+
+  <text x="56" y="118" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif" font-size="44" font-weight="900" fill="#ffffff" letter-spacing="-0.5">Measuring &amp; Forecasting Takeoff</text>
+  <text x="58" y="156" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="22" font-weight="600" fill="#f43f5e">Capability Tripwires, Horizon Metrics &amp; Takeoff Models</text>
+  <text x="58" y="190" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="16" font-weight="400" fill="#94a3b8">Quantifying autonomous work duration, software explosion models and tipping points.</text>
+
+  <g transform="translate(58, 226)">
+    <g transform="translate(0, 0)">
+      <rect x="0" y="0" width="245" height="90" rx="10" fill="url(#cardTakeoff)" stroke="#f43f5e" stroke-width="1.2" stroke-opacity="0.5"/>
+      <text x="18" y="30" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="15" font-weight="800" fill="#fecdd3">HORIZON METRICS</text>
+      <text x="18" y="54" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="14" font-weight="500" fill="#e2e8f0">Autonomous Work Duration</text>
+      <text x="18" y="74" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="14" font-weight="400" fill="#94a3b8">METR Benchmark Trends</text>
+    </g>
+
+    <g transform="translate(265, 0)">
+      <rect x="0" y="0" width="250" height="90" rx="10" fill="url(#cardTakeoff)" stroke="#fbbf24" stroke-width="1.2" stroke-opacity="0.5"/>
+      <text x="18" y="30" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="15" font-weight="800" fill="#fde68a">TAKEOFF MODELS</text>
+      <text x="18" y="54" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="14" font-weight="500" fill="#e2e8f0">Cotra · Davidson Models</text>
+      <text x="18" y="74" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="14" font-weight="400" fill="#94a3b8">Slow vs. Fast Discontinuity</text>
+    </g>
+  </g>
+
+  <!-- Right Side: Compounding Exponential Trajectory Chart -->
+  <g transform="translate(860, 180)">
+    <!-- Coordinate Grid -->
+    <line x1="-90" y1="80" x2="100" y2="80" stroke="#475569" stroke-width="1.5"/>
+    <line x1="-90" y1="80" x2="-90" y2="-90" stroke="#475569" stroke-width="1.5"/>
+
+    <!-- Tripwire Threshold Line -->
+    <line x1="-90" y1="-30" x2="100" y2="-30" stroke="#fbbf24" stroke-width="1.5" stroke-dasharray="4 4"/>
+    <text x="95" y="-36" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="14" font-weight="700" fill="#fbbf24" text-anchor="end">Tripwire Threshold</text>
+
+    <!-- Takeoff Exponential Curve -->
+    <path d="M -90 75 Q 10 70 50 15 T 85 -85" fill="none" stroke="#f43f5e" stroke-width="3"/>
+
+    <!-- Inflection Point -->
+    <circle cx="50" cy="15" r="6" fill="#f43f5e"/>
+    <circle cx="85" cy="-85" r="7" fill="#fbbf24"/>
+    <text x="40" y="38" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="14" font-weight="800" fill="#ffffff">Takeoff</text>
+  </g>
+</svg>

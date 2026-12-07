@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bgEureka" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050814"/>
+      <stop offset="50%" stop-color="#0b1124"/>
+      <stop offset="100%" stop-color="#141026"/>
+    </linearGradient>
+
+    <!-- Radial Eureka Spark Glow -->
+    <radialGradient id="sparkGlow" cx="88%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.32"/>
+      <stop offset="35%" stop-color="#f59e0b" stop-opacity="0.14"/>
+      <stop offset="70%" stop-color="#050814" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#050814" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Pillar Card Gradients -->
+    <linearGradient id="cardGrad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10253f"/>
+      <stop offset="100%" stop-color="#091424"/>
+    </linearGradient>
+    <linearGradient id="cardGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0c2d25"/>
+      <stop offset="100%" stop-color="#081c17"/>
+    </linearGradient>
+    <linearGradient id="cardGrad3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#24143a"/>
+      <stop offset="100%" stop-color="#130b20"/>
+    </linearGradient>
+    <linearGradient id="cardGrad4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#321223"/>
+      <stop offset="100%" stop-color="#1b0a13"/>
+    </linearGradient>
+
+    <!-- Filament Gold Gradient -->
+    <linearGradient id="goldFilament" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fffbeb"/>
+      <stop offset="40%" stop-color="#fef08a"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect x="0" y="0" width="1200" height="360" rx="16" fill="url(#bgEureka)"/>
+  <rect x="2" y="2" width="1196" height="356" rx="14" fill="none" stroke="#334155" stroke-opacity="0.5" stroke-width="1.5"/>
+  <rect x="0" y="0" width="1200" height="360" rx="16" fill="url(#sparkGlow)"/>
+
+  <!-- Left Side: Title & The Book Core -->
+  <g transform="translate(56, 36)">
+    <!-- Domain Badge -->
+    <rect x="0" y="0" width="340" height="30" rx="6" fill="#131e3a" stroke="#f59e0b" stroke-width="1.2" stroke-opacity="0.8"/>
+    <circle cx="15" cy="15" r="4" fill="#fbbf24"/>
+    <text x="28" y="20" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif" font-size="14" font-weight="700" fill="#fde68a" letter-spacing="0.8">THE EUREKA MACHINE · SOCHER 2026</text>
+  </g>
+
+  <!-- Title & Subtitle -->
+  <text x="56" y="118" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif" font-size="44" font-weight="900" fill="#ffffff" letter-spacing="-0.5">The Eureka Machine</text>
+  <text x="58" y="156" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="22" font-weight="600" fill="#fbbf24">AI Unlocking a New Era of Scientific Discoveries</text>
+  <text x="58" y="190" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="17" font-weight="400" fill="#94a3b8">The public manifesto behind Recursive: self-improving AI driving physical science.</text>
+
+  <!-- Lower Left Card: The Convergence Thesis -->
+  <g transform="translate(58, 226)">
+    <rect x="0" y="0" width="490" height="90" rx="10" fill="#0c1426" stroke="#f59e0b" stroke-width="1.2" stroke-opacity="0.5"/>
+    <text x="20" y="32" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="16" font-weight="800" fill="#fef08a" letter-spacing="0.5">THE FOUR PILLARS CONVERGENCE</text>
+    <text x="20" y="58" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="15" font-weight="400" fill="#cbd5e1">Knowledge Map · Model of Reality · Simulation · Robotic Lab</text>
+    <text x="20" y="78" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="14" font-weight="500" fill="#38bdf8">Compressing a century of breakthrough research into the next decade.</text>
+  </g>
+
+  <!-- Right Side: Four Pillars Converging on Central Eureka Spark -->
+
+  <!-- Convergence Rays / Circuit Traces to Center (cx=1050, cy=180) -->
+  <path d="M 755 85 C 840 85, 950 140, 1030 170" fill="none" stroke="#38bdf8" stroke-width="2.5" stroke-dasharray="5 4" stroke-opacity="0.8"/>
+  <path d="M 755 145 C 840 145, 940 165, 1025 178" fill="none" stroke="#34d399" stroke-width="2.5" stroke-dasharray="5 4" stroke-opacity="0.8"/>
+  <path d="M 755 215 C 840 215, 940 195, 1025 182" fill="none" stroke="#c084fc" stroke-width="2.5" stroke-dasharray="5 4" stroke-opacity="0.8"/>
+  <path d="M 755 275 C 840 275, 950 220, 1030 190" fill="none" stroke="#fb7185" stroke-width="2.5" stroke-dasharray="5 4" stroke-opacity="0.8"/>
+
+  <!-- Pillar 1: Knowledge Map -->
+  <g transform="translate(570, 60)">
+    <rect x="0" y="0" width="185" height="50" rx="8" fill="url(#cardGrad1)" stroke="#38bdf8" stroke-width="1.5"/>
+    <circle cx="16" cy="25" r="5" fill="#38bdf8"/>
+    <text x="30" y="24" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="15" font-weight="800" fill="#e0f2fe">Knowledge Map</text>
+    <text x="30" y="42" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="14" font-weight="500" fill="#7dd3fc">LLMs · Living Corpus</text>
+  </g>
+
+  <!-- Pillar 2: Model of Reality -->
+  <g transform="translate(570, 120)">
+    <rect x="0" y="0" width="185" height="50" rx="8" fill="url(#cardGrad2)" stroke="#34d399" stroke-width="1.5"/>
+    <circle cx="16" cy="25" r="5" fill="#34d399"/>
+    <text x="30" y="24" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="15" font-weight="800" fill="#ecfdf5">Model of Reality</text>
+    <text x="30" y="42" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="14" font-weight="500" fill="#a7f3d0">Physical Laws &amp; Data</text>
+  </g>
+
+  <!-- Pillar 3: Simulation -->
+  <g transform="translate(570, 190)">
+    <rect x="0" y="0" width="185" height="50" rx="8" fill="url(#cardGrad3)" stroke="#c084fc" stroke-width="1.5"/>
+    <circle cx="16" cy="25" r="5" fill="#c084fc"/>
+    <text x="30" y="24" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="15" font-weight="800" fill="#faf5ff">Simulation</text>
+    <text x="30" y="42" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="14" font-weight="500" fill="#e9d5ff">High-Fidelity Virtual</text>
+  </g>
+
+  <!-- Pillar 4: Robotic Lab -->
+  <g transform="translate(570, 250)">
+    <rect x="0" y="0" width="185" height="50" rx="8" fill="url(#cardGrad4)" stroke="#fb7185" stroke-width="1.5"/>
+    <circle cx="16" cy="25" r="5" fill="#fb7185"/>
+    <text x="30" y="24" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="15" font-weight="800" fill="#fff1f2">Robotic Lab</text>
+    <text x="30" y="42" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="14" font-weight="500" fill="#fecdd3">Autonomous Wet-Lab</text>
+  </g>
+
+  <!-- Central Convergence: The Eureka Spark / Lightbulb Hub -->
+  <g transform="translate(1050, 180)">
+    <!-- Outer Radiant Halo -->
+    <circle cx="0" cy="0" r="74" fill="#fbbf24" fill-opacity="0.12"/>
+    <circle cx="0" cy="0" r="58" fill="#f59e0b" fill-opacity="0.2"/>
+    <circle cx="0" cy="0" r="44" fill="#1e180a" stroke="#fbbf24" stroke-width="2.5"/>
+
+    <!-- Lightbulb Filament & Spark Icon -->
+    <!-- Bulb Glass Contour -->
+    <path d="M -16 -8 C -22 -18 -16 -30 0 -30 C 16 -30 22 -18 16 -8 C 12 -2 8 8 8 16 L -8 16 C -8 8 -12 -2 -16 -8 Z" fill="none" stroke="url(#goldFilament)" stroke-width="2.5" stroke-linejoin="round"/>
+    <!-- Bulb Base Screw Threads -->
+    <line x1="-6" y1="20" x2="6" y2="20" stroke="#fef08a" stroke-width="2.5"/>
+    <line x1="-5" y1="24" x2="5" y2="24" stroke="#f59e0b" stroke-width="2"/>
+
+    <!-- Radiant Filament Core (Eureka Spark) -->
+    <circle cx="0" cy="-15" r="6" fill="#ffffff"/>
+    <path d="M 0 -26 L 0 -4 M -11 -15 L 11 -15 M -8 -23 L 8 -7 M -8 -7 L 8 -23" stroke="#fef08a" stroke-width="2"/>
+
+    <!-- Radiating Spark Rays -->
+    <line x1="0" y1="-38" x2="0" y2="-48" stroke="#fbbf24" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="28" y1="-28" x2="36" y2="-36" stroke="#fbbf24" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="38" y1="0" x2="48" y2="0" stroke="#fbbf24" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="-28" y1="-28" x2="-36" y2="-36" stroke="#fbbf24" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="-38" y1="0" x2="-48" y2="0" stroke="#fbbf24" stroke-width="2.5" stroke-linecap="round"/>
+
+    <!-- Badge Beneath Bulb -->
+    <rect x="-42" y="48" width="84" height="22" rx="5" fill="#0f172a" stroke="#f59e0b" stroke-width="1.2"/>
+    <text x="0" y="64" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="14" font-weight="900" fill="#fef08a" text-anchor="middle" letter-spacing="1">EUREKA</text>
+  </g>
+</svg>

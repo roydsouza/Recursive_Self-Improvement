@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bgReading" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060914"/>
+      <stop offset="50%" stop-color="#0b1227"/>
+      <stop offset="100%" stop-color="#15102c"/>
+    </linearGradient>
+
+    <!-- Radial Illumination Glow -->
+    <radialGradient id="readGlow" cx="82%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.2"/>
+      <stop offset="45%" stop-color="#818cf8" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#060914" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Book Spine / Folio Gradients -->
+    <linearGradient id="bookCover1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e3a8a"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="bookCover2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#065f46"/>
+      <stop offset="100%" stop-color="#064e3b"/>
+    </linearGradient>
+    <linearGradient id="bookCover3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#581c87"/>
+      <stop offset="100%" stop-color="#3b0764"/>
+    </linearGradient>
+
+    <linearGradient id="pageGlow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#cbd5e1"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect x="0" y="0" width="1200" height="360" rx="16" fill="url(#bgReading)"/>
+  <rect x="2" y="2" width="1196" height="356" rx="14" fill="none" stroke="#334155" stroke-opacity="0.5" stroke-width="1.5"/>
+  <rect x="0" y="0" width="1200" height="360" rx="16" fill="url(#readGlow)"/>
+
+  <!-- Left Side: Title & Catalog Metadata -->
+  <g transform="translate(56, 36)">
+    <!-- Domain Badge -->
+    <rect x="0" y="0" width="370" height="30" rx="6" fill="#131e3a" stroke="#818cf8" stroke-width="1.2" stroke-opacity="0.8"/>
+    <circle cx="15" cy="15" r="4" fill="#818cf8"/>
+    <text x="28" y="20" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif" font-size="14" font-weight="700" fill="#c7d2fe" letter-spacing="0.8">RECURSIVE SELF-IMPROVEMENT · CANON</text>
+  </g>
+
+  <!-- Title & Subtitle -->
+  <text x="56" y="118" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif" font-size="44" font-weight="900" fill="#ffffff" letter-spacing="-0.5">Reading: Books &amp; Essays</text>
+  <text x="58" y="156" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="22" font-weight="600" fill="#818cf8">Foundational Texts, Manifestos &amp; Critical Inquiries</text>
+  <text x="58" y="190" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="17" font-weight="400" fill="#94a3b8">Synthesizing arguments on recursive takeoff, architectural limits and safety.</text>
+
+  <!-- Lower Left Information Cards -->
+  <g transform="translate(58, 226)">
+    <!-- Card 1: Core Research Themes -->
+    <g transform="translate(0, 0)">
+      <rect x="0" y="0" width="250" height="90" rx="10" fill="#0d152a" stroke="#38bdf8" stroke-width="1.2" stroke-opacity="0.4"/>
+      <text x="18" y="32" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="15" font-weight="800" fill="#7dd3fc" letter-spacing="0.5">CANONICAL THEMES</text>
+      <text x="18" y="56" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="14" font-weight="500" fill="#e2e8f0">Takeoff Speed &amp; Hardness</text>
+      <text x="18" y="76" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="14" font-weight="400" fill="#94a3b8">Gödel Machines &amp; Seed AI</text>
+    </g>
+
+    <!-- Card 2: Featured Texts -->
+    <g transform="translate(268, 0)">
+      <rect x="0" y="0" width="260" height="90" rx="10" fill="#0d152a" stroke="#818cf8" stroke-width="1.2" stroke-opacity="0.4"/>
+      <text x="18" y="32" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="15" font-weight="800" fill="#c7d2fe" letter-spacing="0.5">FEATURED WORKS</text>
+      <text x="18" y="56" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="14" font-weight="500" fill="#e2e8f0">The Eureka Machine (2026)</text>
+      <text x="18" y="76" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="14" font-weight="400" fill="#94a3b8">Bostrom, Vinge, Good &amp; Kurzweil</text>
+    </g>
+  </g>
+
+  <!-- Right Side: Graphic Composition of Open Manuscript & Radiating Knowledge Spines -->
+  <!-- Radiating Neural Graph Streams from Book -->
+  <path d="M 910 170 C 970 120, 1020 90, 1100 85" fill="none" stroke="#38bdf8" stroke-width="2" stroke-dasharray="4 4" stroke-opacity="0.7"/>
+  <path d="M 920 185 C 990 160, 1040 150, 1120 155" fill="none" stroke="#818cf8" stroke-width="2" stroke-dasharray="4 4" stroke-opacity="0.7"/>
+  <path d="M 910 200 C 980 220, 1030 240, 1110 250" fill="none" stroke="#34d399" stroke-width="2" stroke-dasharray="4 4" stroke-opacity="0.7"/>
+
+  <!-- Knowledge Nodes -->
+  <circle cx="1100" cy="85" r="5" fill="#38bdf8"/>
+  <circle cx="1120" cy="155" r="5" fill="#818cf8"/>
+  <circle cx="1110" cy="250" r="5" fill="#34d399"/>
+
+  <!-- Stacked Volumes (Base) -->
+  <g transform="translate(680, 240)">
+    <!-- Bottom Book: Emerald -->
+    <rect x="0" y="30" width="220" height="26" rx="4" fill="url(#bookCover2)" stroke="#10b981" stroke-width="1.2"/>
+    <line x1="20" y1="30" x2="20" y2="56" stroke="#059669" stroke-width="1.5"/>
+    <text x="110" y="48" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="14" font-weight="700" fill="#a7f3d0" text-anchor="middle">FOUNDATIONS &amp; THEORY</text>
+
+    <!-- Middle Book: Violet -->
+    <rect x="15" y="0" width="200" height="26" rx="4" fill="url(#bookCover3)" stroke="#c084fc" stroke-width="1.2"/>
+    <line x1="35" y1="0" x2="35" y2="26" stroke="#7e22ce" stroke-width="1.5"/>
+    <text x="115" y="18" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="14" font-weight="700" fill="#e9d5ff" text-anchor="middle">TAKEOFF DYNAMICS</text>
+  </g>
+
+  <!-- Open Folio / Illuminating Codex Above the Stack -->
+  <g transform="translate(760, 75)">
+    <!-- Book Shadow -->
+    <ellipse cx="140" cy="140" rx="140" ry="25" fill="#000000" fill-opacity="0.4"/>
+
+    <!-- Left Page -->
+    <path d="M 140 135 C 100 132, 40 120, 15 110 C 12 110, 10 30, 10 25 C 40 35, 100 48, 140 50 Z" fill="url(#pageGlow)" stroke="#94a3b8" stroke-width="1"/>
+    <!-- Right Page -->
+    <path d="M 140 135 C 180 132, 240 120, 265 110 C 268 110, 270 30, 270 25 C 240 35, 180 48, 140 50 Z" fill="url(#pageGlow)" stroke="#94a3b8" stroke-width="1"/>
+
+    <!-- Center Spine Binding -->
+    <path d="M 137 50 L 143 50 L 143 135 L 137 135 Z" fill="#475569"/>
+
+    <!-- Bookmark Ribbon -->
+    <path d="M 140 50 Q 148 100 152 155 L 144 148 L 136 155 Q 134 100 140 50 Z" fill="#f59e0b"/>
+
+    <!-- Left Page Text Lines -->
+    <line x1="35" y1="48" x2="115" y2="58" stroke="#64748b" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="35" y1="64" x2="120" y2="74" stroke="#64748b" stroke-width="2" stroke-linecap="round"/>
+    <line x1="35" y1="80" x2="110" y2="90" stroke="#64748b" stroke-width="2" stroke-linecap="round"/>
+    <line x1="35" y1="96" x2="105" y2="106" stroke="#64748b" stroke-width="2" stroke-linecap="round"/>
+
+    <!-- Right Page Text Lines -->
+    <line x1="165" y1="58" x2="245" y2="48" stroke="#64748b" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="160" y1="74" x2="245" y2="64" stroke="#64748b" stroke-width="2" stroke-linecap="round"/>
+    <line x1="165" y1="90" x2="240" y2="80" stroke="#64748b" stroke-width="2" stroke-linecap="round"/>
+    <line x1="165" y1="106" x2="235" y2="96" stroke="#64748b" stroke-width="2" stroke-linecap="round"/>
+
+    <!-- Glowing Spark from Center of Open Book -->
+    <circle cx="140" cy="45" r="6" fill="#38bdf8"/>
+    <path d="M 140 32 L 140 58 M 127 45 L 153 45" stroke="#38bdf8" stroke-width="1.8"/>
+  </g>
+</svg>

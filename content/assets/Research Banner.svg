@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <linearGradient id="bgRes" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050816"/>
+      <stop offset="50%" stop-color="#0c132c"/>
+      <stop offset="100%" stop-color="#141838"/>
+    </linearGradient>
+    <radialGradient id="resGlow" cx="80%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22"/>
+      <stop offset="60%" stop-color="#0c132c" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#050816" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cardRes" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#13203f"/>
+      <stop offset="100%" stop-color="#0b1328"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="360" rx="16" fill="url(#bgRes)"/>
+  <rect x="2" y="2" width="1196" height="356" rx="14" fill="none" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1.5"/>
+  <rect x="0" y="0" width="1200" height="360" rx="16" fill="url(#resGlow)"/>
+
+  <g transform="translate(56, 36)">
+    <rect x="0" y="0" width="310" height="30" rx="6" fill="#10233d" stroke="#38bdf8" stroke-width="1.2" stroke-opacity="0.8"/>
+    <circle cx="15" cy="15" r="4" fill="#38bdf8"/>
+    <text x="28" y="20" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif" font-size="14" font-weight="700" fill="#7dd3fc" letter-spacing="0.8">RESEARCH WING · TAXONOMY</text>
+  </g>
+
+  <text x="56" y="118" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif" font-size="44" font-weight="900" fill="#ffffff" letter-spacing="-0.5">Research: State of the Science</text>
+  <text x="58" y="156" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="22" font-weight="600" fill="#38bdf8">The Eight Pillars of Recursive Self-Improvement</text>
+  <text x="58" y="190" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="16" font-weight="400" fill="#94a3b8">Every key paper linked, summarized, placed in context and graded by evidence.</text>
+
+  <g transform="translate(58, 226)">
+    <g transform="translate(0, 0)">
+      <rect x="0" y="0" width="245" height="90" rx="10" fill="url(#cardRes)" stroke="#38bdf8" stroke-width="1.2" stroke-opacity="0.5"/>
+      <text x="18" y="30" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="15" font-weight="800" fill="#7dd3fc">WHAT GETS IMPROVED?</text>
+      <text x="18" y="54" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="14" font-weight="500" fill="#e2e8f0">Code · Data · Prompts</text>
+      <text x="18" y="74" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="14" font-weight="400" fill="#94a3b8">Algorithms &amp; Research Process</text>
+    </g>
+
+    <g transform="translate(265, 0)">
+      <rect x="0" y="0" width="250" height="90" rx="10" fill="url(#cardRes)" stroke="#34d399" stroke-width="1.2" stroke-opacity="0.5"/>
+      <text x="18" y="30" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="15" font-weight="800" fill="#6ee7b7">HOW WOULD WE KNOW?</text>
+      <text x="18" y="54" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="14" font-weight="500" fill="#e2e8f0">Measuring Takeoff Dynamics</text>
+      <text x="18" y="74" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="14" font-weight="400" fill="#94a3b8">Safety &amp; Control Invariants</text>
+    </g>
+  </g>
+
+  <!-- Right Side: Taxonomy Network Tree -->
+  <g transform="translate(860, 180)">
+    <!-- Central Taxonomy Hub -->
+    <circle cx="0" cy="0" r="28" fill="#1e293b" stroke="#38bdf8" stroke-width="2.5"/>
+    <text x="0" y="5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="14" font-weight="800" fill="#7dd3fc" text-anchor="middle">RSI</text>
+
+    <!-- Radiating Branches -->
+    <!-- 1: Code -->
+    <line x1="0" y1="0" x2="-80" y2="-90" stroke="#38bdf8" stroke-width="2" stroke-dasharray="4 3"/>
+    <circle cx="-80" cy="-90" r="18" fill="#0c2340" stroke="#38bdf8" stroke-width="1.8"/>
+    <text x="-80" y="-85" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="14" font-weight="700" fill="#e0f2fe" text-anchor="middle">Code</text>
+
+    <!-- 2: Data -->
+    <line x1="0" y1="0" x2="0" y2="-105" stroke="#34d399" stroke-width="2" stroke-dasharray="4 3"/>
+    <circle cx="0" cy="-105" r="18" fill="#063025" stroke="#34d399" stroke-width="1.8"/>
+    <text x="0" y="-100" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="14" font-weight="700" fill="#ecfdf5" text-anchor="middle">Data</text>
+
+    <!-- 3: Scaffolds -->
+    <line x1="0" y1="0" x2="80" y2="-90" stroke="#fbbf24" stroke-width="2" stroke-dasharray="4 3"/>
+    <circle cx="80" cy="-90" r="18" fill="#2d2206" stroke="#fbbf24" stroke-width="1.8"/>
+    <text x="80" y="-85" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="14" font-weight="700" fill="#fef3c7" text-anchor="middle">Prompt</text>
+
+    <!-- 4: Learning -->
+    <line x1="0" y1="0" x2="115" y2="-15" stroke="#c084fc" stroke-width="2" stroke-dasharray="4 3"/>
+    <circle cx="115" cy="-15" r="18" fill="#24103a" stroke="#c084fc" stroke-width="1.8"/>
+    <text x="115" y="-10" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="14" font-weight="700" fill="#f3e8ff" text-anchor="middle">Meta</text>
+
+    <!-- 5: Research -->
+    <line x1="0" y1="0" x2="80" y2="85" stroke="#38bdf8" stroke-width="2" stroke-dasharray="4 3"/>
+    <circle cx="80" cy="85" r="18" fill="#0c2340" stroke="#38bdf8" stroke-width="1.8"/>
+    <text x="80" y="90" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="14" font-weight="700" fill="#e0f2fe" text-anchor="middle">Sci</text>
+
+    <!-- 6: Takeoff -->
+    <line x1="0" y1="0" x2="0" y2="105" stroke="#f43f5e" stroke-width="2" stroke-dasharray="4 3"/>
+    <circle cx="0" cy="105" r="18" fill="#320e1e" stroke="#f43f5e" stroke-width="1.8"/>
+    <text x="0" y="110" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="14" font-weight="700" fill="#ffe4e6" text-anchor="middle">Rate</text>
+
+    <!-- 7: Safety -->
+    <line x1="0" y1="0" x2="-80" y2="85" stroke="#f59e0b" stroke-width="2" stroke-dasharray="4 3"/>
+    <circle cx="-80" cy="85" r="18" fill="#2d2206" stroke="#f59e0b" stroke-width="1.8"/>
+    <text x="-80" y="90" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="14" font-weight="700" fill="#fef3c7" text-anchor="middle">Safe</text>
+
+    <!-- 8: Theory -->
+    <line x1="0" y1="0" x2="-115" y2="-15" stroke="#a78bfa" stroke-width="2" stroke-dasharray="4 3"/>
+    <circle cx="-115" cy="-15" r="18" fill="#24103a" stroke="#a78bfa" stroke-width="1.8"/>
+    <text x="-115" y="-10" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="14" font-weight="700" fill="#f3e8ff" text-anchor="middle">Theo</text>
+  </g>
+</svg>

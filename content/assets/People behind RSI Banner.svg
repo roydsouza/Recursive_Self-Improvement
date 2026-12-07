@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bgRSI" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060913"/>
+      <stop offset="50%" stop-color="#0c1229"/>
+      <stop offset="100%" stop-color="#14112e"/>
+    </linearGradient>
+
+    <!-- Radial Constellation Glow -->
+    <radialGradient id="galleryGlow" cx="78%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.22"/>
+      <stop offset="60%" stop-color="#38bdf8" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#060913" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Card Background -->
+    <linearGradient id="frameBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#18233c"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+
+    <!-- Silhouette Gradients -->
+    <linearGradient id="pioneerSil" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#b45309"/>
+    </linearGradient>
+    <linearGradient id="theoristSil" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#0369a1"/>
+    </linearGradient>
+    <linearGradient id="innovatorSil" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#047857"/>
+    </linearGradient>
+    <linearGradient id="forecasterSil" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#c084fc"/>
+      <stop offset="100%" stop-color="#6b21a8"/>
+    </linearGradient>
+    <linearGradient id="safetySil" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fb7185"/>
+      <stop offset="100%" stop-color="#be123c"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Frame Background -->
+  <rect x="0" y="0" width="1200" height="360" rx="16" fill="url(#bgRSI)"/>
+  <rect x="2" y="2" width="1196" height="356" rx="14" fill="none" stroke="#334155" stroke-opacity="0.5" stroke-width="1.5"/>
+  <rect x="0" y="0" width="1200" height="360" rx="16" fill="url(#galleryGlow)"/>
+
+  <!-- Left Side: Typography & Metadata -->
+  <g transform="translate(56, 36)">
+    <!-- Domain Badge -->
+    <rect x="0" y="0" width="300" height="30" rx="6" fill="#131e3a" stroke="#38bdf8" stroke-width="1.2" stroke-opacity="0.7"/>
+    <circle cx="15" cy="15" r="4" fill="#38bdf8"/>
+    <text x="28" y="20" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif" font-size="14" font-weight="700" fill="#7dd3fc" letter-spacing="0.8">RECURSIVE SELF-IMPROVEMENT</text>
+  </g>
+
+  <!-- Title & Subtitle -->
+  <text x="56" y="118" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif" font-size="44" font-weight="900" fill="#ffffff" letter-spacing="-0.5">People behind RSI</text>
+  <text x="58" y="156" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="22" font-weight="600" fill="#38bdf8">Minds Shaping Recursive Intelligence</text>
+  <text x="58" y="190" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="16" font-weight="400" fill="#94a3b8">From early theoretical seed models to autonomous scientific laboratories.</text>
+
+  <!-- Role Badges / Legend -->
+  <g transform="translate(58, 230)">
+    <!-- Background Panel -->
+    <rect x="0" y="0" width="530" height="84" rx="10" fill="#0b1325" fill-opacity="0.8" stroke="#1e293b" stroke-width="1"/>
+
+    <!-- Row 1: Pioneers, Theorists, Innovators -->
+    <g transform="translate(18, 16)">
+      <!-- Pioneer -->
+      <circle cx="8" cy="12" r="5" fill="#fbbf24"/>
+      <text x="20" y="17" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="15" font-weight="700" fill="#fde68a">Pioneers</text>
+      <text x="86" y="17" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="15" font-weight="400" fill="#64748b">1965–</text>
+
+      <!-- Theorist -->
+      <circle cx="164" cy="12" r="5" fill="#38bdf8"/>
+      <text x="176" y="17" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="15" font-weight="700" fill="#7dd3fc">Theorists</text>
+      <text x="250" y="17" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="15" font-weight="400" fill="#64748b">Minds &amp; Limits</text>
+
+      <!-- Innovator -->
+      <circle cx="374" cy="12" r="5" fill="#34d399"/>
+      <text x="386" y="17" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="15" font-weight="700" fill="#a7f3d0">Innovators</text>
+    </g>
+
+    <!-- Row 2: Forecasters, Safety -->
+    <g transform="translate(18, 48)">
+      <!-- Forecaster -->
+      <circle cx="8" cy="12" r="5" fill="#c084fc"/>
+      <text x="20" y="17" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="15" font-weight="700" fill="#e9d5ff">Forecasters</text>
+      <text x="110" y="17" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="15" font-weight="400" fill="#64748b">Takeoff Dynamics</text>
+
+      <!-- Safety -->
+      <circle cx="260" cy="12" r="5" fill="#fb7185"/>
+      <text x="272" y="17" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="15" font-weight="700" fill="#fecdd3">Safety &amp; Alignment</text>
+      <text x="418" y="17" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="15" font-weight="400" fill="#64748b">Control</text>
+    </g>
+  </g>
+
+  <!-- Right Side: Gallery Constellation of Silhouette Cameos -->
+  <!-- Constellation Connecting Lines -->
+  <path d="M 645 155 Q 700 80 770 95 T 895 85 T 1020 120 T 1125 185" fill="none" stroke="#475569" stroke-width="1.5" stroke-dasharray="4 4" stroke-opacity="0.6"/>
+  <path d="M 700 240 Q 800 280 910 245 T 1055 235" fill="none" stroke="#475569" stroke-width="1.5" stroke-dasharray="4 4" stroke-opacity="0.4"/>
+  <line x1="770" y1="135" x2="730" y2="210" stroke="#334155" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <line x1="895" y1="125" x2="910" y2="215" stroke="#334155" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <line x1="1020" y1="160" x2="1040" y2="210" stroke="#334155" stroke-width="1.2" stroke-dasharray="3 3"/>
+
+  <!-- Frame 1: Pioneer (Gold/Amber) -->
+  <g transform="translate(620, 115)">
+    <rect x="0" y="0" width="94" height="124" rx="12" fill="url(#frameBg)" stroke="#f59e0b" stroke-width="2"/>
+    <ellipse cx="47" cy="50" rx="34" ry="40" fill="#1e1b4b" fill-opacity="0.8" stroke="#d97706" stroke-width="1"/>
+    <circle cx="47" cy="38" r="14" fill="url(#pioneerSil)"/>
+    <path d="M 28 76 C 28 62, 36 57, 47 57 C 58 57, 66 62, 66 76 Z" fill="url(#pioneerSil)"/>
+    <rect x="10" y="96" width="74" height="20" rx="4" fill="#0f172a" stroke="#d97706" stroke-width="0.8"/>
+    <text x="47" y="110" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="14" font-weight="700" fill="#fde68a" text-anchor="middle">PIONEER</text>
+  </g>
+
+  <!-- Frame 2: Theorist (Cyan) -->
+  <g transform="translate(730, 45)">
+    <rect x="0" y="0" width="94" height="124" rx="12" fill="url(#frameBg)" stroke="#0ea5e9" stroke-width="2"/>
+    <ellipse cx="47" cy="50" rx="34" ry="40" fill="#0c2340" stroke="#0284c7" stroke-width="1"/>
+    <circle cx="47" cy="38" r="14" fill="url(#theoristSil)"/>
+    <path d="M 28 76 C 28 62, 36 57, 47 57 C 58 57, 66 62, 66 76 Z" fill="url(#theoristSil)"/>
+    <rect x="8" y="96" width="78" height="20" rx="4" fill="#0f172a" stroke="#0284c7" stroke-width="0.8"/>
+    <text x="47" y="110" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="14" font-weight="700" fill="#7dd3fc" text-anchor="middle">THEORIST</text>
+  </g>
+
+  <!-- Frame 3: Innovator (Emerald/Mint) -->
+  <g transform="translate(850, 45)">
+    <rect x="0" y="0" width="94" height="124" rx="12" fill="url(#frameBg)" stroke="#10b981" stroke-width="2"/>
+    <ellipse cx="47" cy="50" rx="34" ry="40" fill="#063025" stroke="#059669" stroke-width="1"/>
+    <circle cx="47" cy="38" r="14" fill="url(#innovatorSil)"/>
+    <path d="M 28 76 C 28 62, 36 57, 47 57 C 58 57, 66 62, 66 76 Z" fill="url(#innovatorSil)"/>
+    <rect x="6" y="96" width="82" height="20" rx="4" fill="#0f172a" stroke="#059669" stroke-width="0.8"/>
+    <text x="47" y="110" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="14" font-weight="700" fill="#a7f3d0" text-anchor="middle">INNOVATOR</text>
+  </g>
+
+  <!-- Frame 4: Forecaster (Violet) -->
+  <g transform="translate(968, 75)">
+    <rect x="0" y="0" width="98" height="124" rx="12" fill="url(#frameBg)" stroke="#a855f7" stroke-width="2"/>
+    <ellipse cx="49" cy="50" rx="35" ry="40" fill="#24103a" stroke="#7e22ce" stroke-width="1"/>
+    <circle cx="49" cy="38" r="14" fill="url(#forecasterSil)"/>
+    <path d="M 30 76 C 30 62, 38 57, 49 57 C 60 57, 68 62, 68 76 Z" fill="url(#forecasterSil)"/>
+    <rect x="2" y="96" width="94" height="20" rx="4" fill="#0f172a" stroke="#7e22ce" stroke-width="0.8"/>
+    <text x="49" y="110" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="14" font-weight="700" fill="#e9d5ff" text-anchor="middle">FORECASTER</text>
+  </g>
+
+  <!-- Frame 5: Safety (Rose/Coral) -->
+  <g transform="translate(860, 195)">
+    <rect x="0" y="0" width="94" height="124" rx="12" fill="url(#frameBg)" stroke="#f43f5e" stroke-width="2"/>
+    <ellipse cx="47" cy="50" rx="34" ry="40" fill="#300d1e" stroke="#e11d48" stroke-width="1"/>
+    <circle cx="47" cy="38" r="14" fill="url(#safetySil)"/>
+    <path d="M 28 76 C 28 62, 36 57, 47 57 C 58 57, 66 62, 66 76 Z" fill="url(#safetySil)"/>
+    <rect x="14" y="96" width="66" height="20" rx="4" fill="#0f172a" stroke="#e11d48" stroke-width="0.8"/>
+    <text x="47" y="110" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="14" font-weight="700" fill="#fecdd3" text-anchor="middle">SAFETY</text>
+  </g>
+
+  <!-- Orbit Accent Details -->
+  <circle cx="645" cy="155" r="4" fill="#fbbf24"/>
+  <circle cx="1090" cy="165" r="3" fill="#38bdf8"/>
+  <circle cx="730" cy="210" r="3.5" fill="#34d399"/>
+  <circle cx="910" cy="215" r="3.5" fill="#a855f7"/>
+</svg>

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <linearGradient id="bgLog" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050e18"/>
+      <stop offset="50%" stop-color="#091c24"/>
+      <stop offset="100%" stop-color="#141c2c"/>
+    </linearGradient>
+    <radialGradient id="logGlow" cx="82%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.22"/>
+      <stop offset="60%" stop-color="#091c24" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#050e18" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cardLog" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0c2e28"/>
+      <stop offset="100%" stop-color="#061815"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="360" rx="16" fill="url(#bgLog)"/>
+  <rect x="2" y="2" width="1196" height="356" rx="14" fill="none" stroke="#34d399" stroke-opacity="0.35" stroke-width="1.5"/>
+  <rect x="0" y="0" width="1200" height="360" rx="16" fill="url(#logGlow)"/>
+
+  <g transform="translate(56, 36)">
+    <rect x="0" y="0" width="370" height="30" rx="6" fill="#092823" stroke="#34d399" stroke-width="1.2" stroke-opacity="0.8"/>
+    <circle cx="15" cy="15" r="4" fill="#34d399"/>
+    <text x="28" y="20" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif" font-size="14" font-weight="700" fill="#a7f3d0" letter-spacing="0.8">LABORATORY · EXPERIMENT RECORD</text>
+  </g>
+
+  <text x="56" y="118" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif" font-size="44" font-weight="900" fill="#ffffff" letter-spacing="-0.5">Experiment Log</text>
+  <text x="58" y="156" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="22" font-weight="600" fill="#34d399">The Empirical Record of Compounding Runs</text>
+  <text x="58" y="190" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="16" font-weight="400" fill="#94a3b8">Hypothesis, caps, Lilith attack review, held-out scores and conclusions.</text>
+
+  <g transform="translate(58, 226)">
+    <g transform="translate(0, 0)">
+      <rect x="0" y="0" width="245" height="90" rx="10" fill="url(#cardLog)" stroke="#34d399" stroke-width="1.2" stroke-opacity="0.5"/>
+      <text x="18" y="30" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="15" font-weight="800" fill="#a7f3d0">RUN PROTOCOL</text>
+      <text x="18" y="54" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="14" font-weight="500" fill="#e2e8f0">Pre-Registered Hypothesis</text>
+      <text x="18" y="74" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="14" font-weight="400" fill="#94a3b8">Budget &amp; Time Caps</text>
+    </g>
+
+    <g transform="translate(265, 0)">
+      <rect x="0" y="0" width="250" height="90" rx="10" fill="url(#cardLog)" stroke="#38bdf8" stroke-width="1.2" stroke-opacity="0.5"/>
+      <text x="18" y="30" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="15" font-weight="800" fill="#7dd3fc">HELD-OUT METRICS</text>
+      <text x="18" y="54" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="14" font-weight="500" fill="#e2e8f0">Ratchet Score Validation</text>
+      <text x="18" y="74" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="14" font-weight="400" fill="#94a3b8">Hashed Artifact Receipts</text>
+    </g>
+  </g>
+
+  <!-- Right Side: Lab Notebook & Data Graph -->
+  <g transform="translate(860, 180)">
+    <!-- Ledger Notebook Card -->
+    <rect x="-85" y="-80" width="170" height="160" rx="10" fill="#09201c" stroke="#34d399" stroke-width="1.8"/>
+    <rect x="-85" y="-80" width="170" height="28" rx="10" fill="#0f342e"/>
+    <text x="0" y="-62" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="14" font-weight="800" fill="#a7f3d0" text-anchor="middle">EXP-001</text>
+
+    <!-- Entry Lines -->
+    <line x1="-65" y1="-30" x2="65" y2="-30" stroke="#34d399" stroke-width="2"/>
+    <line x1="-65" y1="-10" x2="45" y2="-10" stroke="#475569" stroke-width="2"/>
+    <line x1="-65" y1="10" x2="55" y2="10" stroke="#475569" stroke-width="2"/>
+
+    <!-- Held-out Score Badge -->
+    <rect x="-65" y="30" width="130" height="30" rx="6" fill="#061814" stroke="#34d399" stroke-width="1"/>
+    <text x="0" y="50" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="14" font-weight="700" fill="#34d399" text-anchor="middle">Score: +14.2%</text>
+  </g>
+</svg>

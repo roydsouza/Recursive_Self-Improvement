@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <linearGradient id="bgSrc" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060b18"/>
+      <stop offset="50%" stop-color="#0b172e"/>
+      <stop offset="100%" stop-color="#0e2428"/>
+    </linearGradient>
+    <radialGradient id="srcGlow" cx="82%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22"/>
+      <stop offset="60%" stop-color="#0b172e" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#060b18" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cardSrc" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#102540"/>
+      <stop offset="100%" stop-color="#081424"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="360" rx="16" fill="url(#bgSrc)"/>
+  <rect x="2" y="2" width="1196" height="356" rx="14" fill="none" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1.5"/>
+  <rect x="0" y="0" width="1200" height="360" rx="16" fill="url(#srcGlow)"/>
+
+  <g transform="translate(56, 36)">
+    <rect x="0" y="0" width="370" height="30" rx="6" fill="#0c2036" stroke="#38bdf8" stroke-width="1.2" stroke-opacity="0.8"/>
+    <circle cx="15" cy="15" r="4" fill="#38bdf8"/>
+    <text x="28" y="20" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif" font-size="14" font-weight="700" fill="#7dd3fc" letter-spacing="0.8">REFERENCE · INTELLIGENCE INGEST</text>
+  </g>
+
+  <text x="56" y="118" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif" font-size="44" font-weight="900" fill="#ffffff" letter-spacing="-0.5">Sources</text>
+  <text x="58" y="156" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="22" font-weight="600" fill="#38bdf8">Where Updates Come From &amp; Ingestion Cadence</text>
+  <text x="58" y="190" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="16" font-weight="400" fill="#94a3b8">Factory automated research workers, Nemesis nightly scout, and verification.</text>
+
+  <g transform="translate(58, 226)">
+    <g transform="translate(0, 0)">
+      <rect x="0" y="0" width="245" height="90" rx="10" fill="url(#cardSrc)" stroke="#38bdf8" stroke-width="1.2" stroke-opacity="0.5"/>
+      <text x="18" y="30" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="15" font-weight="800" fill="#7dd3fc">FACTORY FEEDS</text>
+      <text x="18" y="54" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="14" font-weight="500" fill="#e2e8f0">arXiv &amp; Research Workers</text>
+      <text x="18" y="74" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="14" font-weight="400" fill="#94a3b8">Ingested 4× Daily</text>
+    </g>
+
+    <g transform="translate(265, 0)">
+      <rect x="0" y="0" width="250" height="90" rx="10" fill="url(#cardSrc)" stroke="#34d399" stroke-width="1.2" stroke-opacity="0.5"/>
+      <text x="18" y="30" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="15" font-weight="800" fill="#6ee7b7">NIGHTLY SCOUT</text>
+      <text x="18" y="54" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="14" font-weight="500" fill="#e2e8f0">Nemesis Nightly Wire</text>
+      <text x="18" y="74" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="14" font-weight="400" fill="#94a3b8">Minerva Source Verification</text>
+    </g>
+  </g>
+
+  <!-- Right Side: Radar Satellite Dish & Ingest Streams -->
+  <g transform="translate(860, 180)">
+    <path d="M -60 -40 Q 0 40 60 -40" fill="none" stroke="#38bdf8" stroke-width="4"/>
+    <line x1="0" y1="0" x2="35" y2="-65" stroke="#38bdf8" stroke-width="2.5"/>
+    <circle cx="35" cy="-65" r="7" fill="#fbbf24"/>
+
+    <!-- Radio Waves -->
+    <path d="M 50 -80 A 25 25 0 0 1 70 -50" fill="none" stroke="#38bdf8" stroke-width="2" stroke-dasharray="3 3"/>
+    <path d="M 65 -95 A 45 45 0 0 1 95 -45" fill="none" stroke="#34d399" stroke-width="2" stroke-dasharray="4 4"/>
+  </g>
+</svg>

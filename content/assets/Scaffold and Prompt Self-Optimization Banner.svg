@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <linearGradient id="bgScaff" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050a18"/>
+      <stop offset="50%" stop-color="#081b2c"/>
+      <stop offset="100%" stop-color="#0f2228"/>
+    </linearGradient>
+    <radialGradient id="scaffGlow" cx="82%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22"/>
+      <stop offset="60%" stop-color="#081b2c" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#050a18" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cardScaff" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0d293d"/>
+      <stop offset="100%" stop-color="#071824"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="360" rx="16" fill="url(#bgScaff)"/>
+  <rect x="2" y="2" width="1196" height="356" rx="14" fill="none" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1.5"/>
+  <rect x="0" y="0" width="1200" height="360" rx="16" fill="url(#scaffGlow)"/>
+
+  <g transform="translate(56, 36)">
+    <rect x="0" y="0" width="350" height="30" rx="6" fill="#0d2338" stroke="#38bdf8" stroke-width="1.2" stroke-opacity="0.8"/>
+    <circle cx="15" cy="15" r="4" fill="#38bdf8"/>
+    <text x="28" y="20" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif" font-size="14" font-weight="700" fill="#7dd3fc" letter-spacing="0.8">RESEARCH TAXONOMY · SCAFFOLDS</text>
+  </g>
+
+  <text x="56" y="118" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif" font-size="44" font-weight="900" fill="#ffffff" letter-spacing="-0.5">Scaffold &amp; Prompt Optimization</text>
+  <text x="58" y="156" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="22" font-weight="600" fill="#38bdf8">Searching the Space of Workflows, Prompts &amp; Tools</text>
+  <text x="58" y="190" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="16" font-weight="400" fill="#94a3b8">Improving the system architecture surrounding models rather than altering weights.</text>
+
+  <g transform="translate(58, 226)">
+    <g transform="translate(0, 0)">
+      <rect x="0" y="0" width="245" height="90" rx="10" fill="url(#cardScaff)" stroke="#38bdf8" stroke-width="1.2" stroke-opacity="0.5"/>
+      <text x="18" y="30" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="15" font-weight="800" fill="#7dd3fc">PROMPT SEARCH</text>
+      <text x="18" y="54" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="14" font-weight="500" fill="#e2e8f0">OPRO · PromptBreeder</text>
+      <text x="18" y="74" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="14" font-weight="400" fill="#94a3b8">Evolutionary Prompt Mutation</text>
+    </g>
+
+    <g transform="translate(265, 0)">
+      <rect x="0" y="0" width="250" height="90" rx="10" fill="url(#cardScaff)" stroke="#14b8a6" stroke-width="1.2" stroke-opacity="0.5"/>
+      <text x="18" y="30" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="15" font-weight="800" fill="#5eead4">HARNESS ADAPTATION</text>
+      <text x="18" y="54" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="14" font-weight="500" fill="#e2e8f0">DSPy · Self-Wiring Graphs</text>
+      <text x="18" y="74" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="14" font-weight="400" fill="#94a3b8">Coven Harness Self-Correction</text>
+    </g>
+  </g>
+
+  <!-- Right Side: Modular Workflow Graph -->
+  <g transform="translate(860, 180)">
+    <!-- Node A: Prompt -->
+    <rect x="-90" y="-70" width="80" height="40" rx="8" fill="#092036" stroke="#38bdf8" stroke-width="1.5"/>
+    <text x="-50" y="-45" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="14" font-weight="700" fill="#7dd3fc" text-anchor="middle">Prompt</text>
+
+    <!-- Node B: Tool Routing -->
+    <rect x="10" y="-70" width="80" height="40" rx="8" fill="#072b26" stroke="#14b8a6" stroke-width="1.5"/>
+    <text x="50" y="-45" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="14" font-weight="700" fill="#5eead4" text-anchor="middle">Router</text>
+
+    <!-- Node C: Evaluator -->
+    <rect x="10" y="30" width="80" height="40" rx="8" fill="#241b08" stroke="#fbbf24" stroke-width="1.5"/>
+    <text x="50" y="55" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="14" font-weight="700" fill="#fde68a" text-anchor="middle">Scorer</text>
+
+    <!-- Node D: Mutator -->
+    <rect x="-90" y="30" width="80" height="40" rx="8" fill="#20102e" stroke="#c084fc" stroke-width="1.5"/>
+    <text x="-50" y="55" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="14" font-weight="700" fill="#e9d5ff" text-anchor="middle">Mutate</text>
+
+    <!-- Connecting Circuit Flow -->
+    <line x1="-10" y1="-50" x2="10" y2="-50" stroke="#38bdf8" stroke-width="2"/>
+    <line x1="50" y1="-30" x2="50" y2="30" stroke="#14b8a6" stroke-width="2"/>
+    <line x1="10" y1="50" x2="-10" y2="50" stroke="#fbbf24" stroke-width="2"/>
+    <line x1="-50" y1="30" x2="-50" y2="-30" stroke="#c084fc" stroke-width="2"/>
+  </g>
+</svg>

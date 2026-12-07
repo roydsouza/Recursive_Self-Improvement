@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <linearGradient id="bgCode" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050a18"/>
+      <stop offset="50%" stop-color="#0b1730"/>
+      <stop offset="100%" stop-color="#071a24"/>
+    </linearGradient>
+    <radialGradient id="codeGlow" cx="82%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22"/>
+      <stop offset="60%" stop-color="#0b1730" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#050a18" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cardCode" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#122744"/>
+      <stop offset="100%" stop-color="#09172c"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="360" rx="16" fill="url(#bgCode)"/>
+  <rect x="2" y="2" width="1196" height="356" rx="14" fill="none" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1.5"/>
+  <rect x="0" y="0" width="1200" height="360" rx="16" fill="url(#codeGlow)"/>
+
+  <g transform="translate(56, 36)">
+    <rect x="0" y="0" width="350" height="30" rx="6" fill="#0d2138" stroke="#38bdf8" stroke-width="1.2" stroke-opacity="0.8"/>
+    <circle cx="15" cy="15" r="4" fill="#38bdf8"/>
+    <text x="28" y="20" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif" font-size="14" font-weight="700" fill="#7dd3fc" letter-spacing="0.8">RESEARCH TAXONOMY · AGENT CODE</text>
+  </g>
+
+  <text x="56" y="118" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif" font-size="44" font-weight="900" fill="#ffffff" letter-spacing="-0.5">Self-Modifying Agents &amp; Code</text>
+  <text x="58" y="156" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="22" font-weight="600" fill="#38bdf8">Autonomous Code Rewriting &amp; Architectural Self-Evolution</text>
+  <text x="58" y="190" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="16" font-weight="400" fill="#94a3b8">Agents rewriting their own tools, prompt chains and codebases to boost performance.</text>
+
+  <g transform="translate(58, 226)">
+    <g transform="translate(0, 0)">
+      <rect x="0" y="0" width="245" height="90" rx="10" fill="url(#cardCode)" stroke="#38bdf8" stroke-width="1.2" stroke-opacity="0.5"/>
+      <text x="18" y="30" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="15" font-weight="800" fill="#7dd3fc">CODE REWRITING</text>
+      <text x="18" y="54" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="14" font-weight="500" fill="#e2e8f0">Self-Referential Programs</text>
+      <text x="18" y="74" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="14" font-weight="400" fill="#94a3b8">Darwin Gödel Machine · AutoGen</text>
+    </g>
+
+    <g transform="translate(265, 0)">
+      <rect x="0" y="0" width="250" height="90" rx="10" fill="url(#cardCode)" stroke="#34d399" stroke-width="1.2" stroke-opacity="0.5"/>
+      <text x="18" y="30" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="15" font-weight="800" fill="#a7f3d0">VALIDATION CHECKS</text>
+      <text x="18" y="54" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="14" font-weight="500" fill="#e2e8f0">Blind Score Ratchets</text>
+      <text x="18" y="74" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif" font-size="14" font-weight="400" fill="#94a3b8">Plateau &amp; Regression Guards</text>
+    </g>
+  </g>
+
+  <!-- Right Side: Double Helix Code Diff Spiral -->
+  <g transform="translate(870, 180)">
+    <!-- Code Editor Box -->
+    <rect x="-85" y="-85" width="170" height="170" rx="12" fill="#081426" stroke="#38bdf8" stroke-width="2"/>
+    <rect x="-85" y="-85" width="170" height="26" rx="12" fill="#0f243e"/>
+    <circle cx="-65" cy="-72" r="4.5" fill="#f43f5e"/>
+    <circle cx="-50" cy="-72" r="4.5" fill="#fbbf24"/>
+    <circle cx="-35" cy="-72" r="4.5" fill="#34d399"/>
+
+    <!-- Syntax Code Lines -->
+    <line x1="-65" y1="-40" x2="-10" y2="-40" stroke="#38bdf8" stroke-width="3" stroke-linecap="round"/>
+    <line x1="-5" y1="-40" x2="45" y2="-40" stroke="#94a3b8" stroke-width="3" stroke-linecap="round"/>
+
+    <!-- Green Addition Diff -->
+    <rect x="-85" y="-28" width="170" height="22" rx="4" fill="#063528"/>
+    <text x="-75" y="-12" font-family="monospace" font-size="14" font-weight="700" fill="#34d399">+ def rsi():</text>
+
+    <!-- Blue Function Call -->
+    <line x1="-55" y1="7" x2="35" y2="7" stroke="#38bdf8" stroke-width="3" stroke-linecap="round"/>
+    <line x1="-55" y1="25" x2="55" y2="25" stroke="#94a3b8" stroke-width="3" stroke-linecap="round"/>
+
+    <!-- Compounding Cycle Arrow -->
+    <path d="M 95 30 C 115 5 115 -35 90 -55" fill="none" stroke="#34d399" stroke-width="2.5" stroke-dasharray="4 3"/>
+    <polygon points="90,-55 96,-45 84,-48" fill="#34d399"/>
+  </g>
+</svg>
