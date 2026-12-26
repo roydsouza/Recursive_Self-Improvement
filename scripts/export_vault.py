@@ -67,6 +67,30 @@ PAGE_EDITS = [
      "> - **Next lever:** Delegent points at which model runs each subtask [7].\n"),
     ("Research/Scaffold and Prompt Self-Optimization.md", "- The Coven's own harnessing: Enhancement — Harness² Ideas, and the amendment adapting it (ratified 2026-11-26; link in the hub's related-vaults list)\n", ""),
 ]
+# Home-page sections dropped whole: the heading and everything under it, to the next heading of the same or a
+# higher level. Each must be found exactly once. "How this vault stays current" names the Coven and its private
+# intake folders (Roy, 2026-12-26: keep it in the vault, off the site).
+HUB_REMOVE_SECTIONS = ["## 🔄 How this vault stays current"]
+
+
+def remove_section(text: str, heading: str) -> tuple[str, int]:
+    """Drop the section under this exact heading line; return the text and how many sections went."""
+    level = len(heading) - len(heading.lstrip("#"))
+    out, skipping, found = [], False, 0
+    for line in text.split("\n"):
+        m = re.match(r"^(#{1,6})\s", line)
+        if skipping:
+            if m and len(m.group(1)) <= level:
+                skipping = False
+            else:
+                continue
+        if line.strip() == heading:
+            skipping, found = True, found + 1
+            continue
+        out.append(line)
+    return "\n".join(out), found
+
+
 # Table rows on the home page naming an unpublished page are dropped; this many are expected.
 PRIVATE_ROW = re.compile(r"^\|[^\n]*\*\*(About This Vault|Inbox|Incoming|Lab Safety Rules)\*\*[^\n]*\|\n", re.M)
 PRIVATE_ROWS = 0
@@ -160,6 +184,10 @@ def main() -> int:
                     if text.count(a) != 1:
                         sys.exit(f"home-page edit no longer matches, update the script: {a[:60]!r}")
                     text = text.replace(a, b)
+                for heading in HUB_REMOVE_SECTIONS:
+                    text, n = remove_section(text, heading)
+                    if n != 1:
+                        sys.exit(f"expected one home-page section {heading!r}, found {n}; update the script")
                 text, n = PRIVATE_ROW.subn("", text)
                 if n != PRIVATE_ROWS:
                     sys.exit(f"expected {PRIVATE_ROWS} private rows on the home page, found {n}; update the script")
