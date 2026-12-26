@@ -1,7 +1,7 @@
 ---
 title: "Foundations and Theory"
 type: research-area
-updated: 2026-10-30
+updated: 2026-12-26
 ---
 
 [[index|Recursive Self-Improvement]] › [[Research]] › Foundations and Theory
@@ -23,6 +23,7 @@ updated: 2026-10-30
 
 | Paper | Date | What it does | How it relates | Value (graded 2026-11-02) | Impact (graded 2026-11-02) | Evidence |
 |---|---|---|---|:-:|:-:|:-:|
+| [Understanding the "Recursive" in Recursive Self-Improvement: Lessons from Automated Kernel Optimization](https://arxiv.org/abs/2612.33075) | 2026-12-20 | Kernel-optimisation agents plateau in local optima; recursing on the optimizer — not just the kernel — is what the word "recursive" actually demands. | A worked definition of the area's founding term: improving the target is ordinary hill climbing; improving the improver is the recursion. | 🔮 4 | 🔮 3 | 🟡 Preprint |
 | [Recursive Self-Improvement in AI: From Bounded Self-Refinement to Autonomous Research Loops](https://arxiv.org/abs/2607.07663) | 2026-07-08 | Surveys 1,250 papers and classifies what is improved and how evaluation closes the loop. | Maps the other entries by loop design and evaluator role; a survey frame rather than new empirical evidence. | 🔮 3 | 🔮 1 | 🟡 Preprint |
 | [The Singularity: A Philosophical Analysis](https://consc.net/papers/singularity.pdf) | 2010 | Analyzes intelligence and speed explosions, assumptions, constraints, and possible outcomes. | Analyzes Good’s intelligence-explosion claim and clarifies assumptions shared by the later agent models. | 🔮 5 | 5 | 🔵 Peer-reviewed |
 | [The Basic AI Drives](https://selfawaresystems.com/2007/11/30/paper-on-the-basic-ai-drives/) | 2008 | Explains why goal-directed agents may seek self-improvement, resources, and goal preservation. | Supplies agent-level reasons for self-improvement that complement Good’s system-level explosion argument. | 🔮 5 | 5 | 🔵 Peer-reviewed |

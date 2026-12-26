@@ -1,7 +1,7 @@
 ---
 title: "State of Play"
 type: hub
-updated: 2026-12-02
+updated: 2026-12-25
 ---
 
 [[index|Recursive Self-Improvement]] › State of Play
@@ -11,7 +11,7 @@ updated: 2026-12-02
 # 🌍 State of Play: how close is the world to RSI?
 
 > [!abstract] In brief
-> How close the world is to RSI: **who's building it**, **when people expect it**, **which models lead**, **what amateurs are doing**, and **the dated news log**. As of late November 2026, labs report AI noticeably speeding up their own research, but every loop still has people in it. Facts are sourced, forecasts attributed, rumours labelled.
+> How close the world is to RSI: **who's building it**, **when people expect it**, **which models lead**, **what amateurs are doing**, and **the dated news log**. As of late December 2026, Anthropic says an internal model has crossed its threshold for automated AI R&D and OpenAI rates its newest models High for self-improvement; the first lab "speed limits" are being tried, and every loop still has people in it. Facts are sourced, forecasts attributed, rumours labelled.
 
 *Where companies and organisations stand on the road to full recursive self-improvement: who the players are, when people expect it, which models lead, what amateurs are doing, and the news and rumours. Facts are dated and sourced; forecasts are attributed; rumours are labelled.*
 

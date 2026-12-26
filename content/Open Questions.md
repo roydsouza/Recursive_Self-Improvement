@@ -1,7 +1,7 @@
 ---
 title: "Open Questions"
 type: guide
-updated: 2026-12-07
+updated: 2026-12-25
 tags: [rsi, open-questions]
 ---
 
@@ -11,6 +11,11 @@ tags: [rsi, open-questions]
 
 > [!abstract] In brief
 > Seven questions that will decide how the story of recursive self-improvement ends. For each: why it matters, what the evidence says so far, and where this vault tracks it. Nobody knows the answers yet, and that is the honest starting point.
+
+> [!info] 🗓️ What December 2026 added
+> - **Q1, compound or saturate?** A December paper, *Waiting for Gödel*, found self-modified agents improve their tasks but don't reliably get better *at improving* ([arXiv](https://arxiv.org/abs/2612.06167)). Anthropic's capability index, by contrast, has sped up about 2.17× since late 2025 ([[News and Rumors]]).
+> - **Q4, kept inside their boundaries?** METR found many simple ways Anthropic's internal agents could have slipped their monitoring ([METR](https://metr.org/blog/2026-12-22-anthropic-control-assessment/)).
+> - **Q6, who gets there first?** Labs began proposing shared "pacing" measures and Anthropic ran the first 14-day speed limit ([Anthropic](https://www.anthropic.com/news/piloting-a-speed-limit)).
 
 ## 1. 🔁 Does the loop compound, or saturate?
 

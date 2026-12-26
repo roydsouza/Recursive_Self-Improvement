@@ -1,7 +1,7 @@
 ---
 title: "Research"
 type: hub
-updated: 2026-12-02
+updated: 2026-12-26
 ---
 
 [[index|Recursive Self-Improvement]] › Research
