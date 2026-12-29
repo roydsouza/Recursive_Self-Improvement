@@ -1,7 +1,7 @@
 ---
 title: "Automated AI Research"
 type: research-area
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 
 [[index|Recursive Self-Improvement]] › [[Research]] › Automated AI Research
@@ -23,6 +23,7 @@ updated: 2026-12-26
 
 | Paper | Date | What it does | How it relates | Value (graded 2026-11-02) | Impact (graded 2026-11-02) | Evidence |
 |---|---|---|---|:-:|:-:|:-:|
+| [Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate](https://arxiv.org/abs/2612.39353) | 2026-12-23 | A platform pairing a Unified Loop — composable, dynamically rewritten and recursively nested improvement algorithms — with a Unified Gate that controls access to heterogeneous devices and environments, validated across text, image, video and audio and CPUs to 3D simulators. | Infrastructure for the recursion itself: the standardised loop-and-gate boundary that self-improving systems otherwise assume. Verified at source. | 🔮 3 | 🔮 2 | 🟡 Preprint |
 | [Do LLMs Have Research Taste? An Analysis Using BoLeBench](https://arxiv.org/abs/2612.35887) | 2026-12-21 | Measures whether models can pick which research ideas to pursue before spending compute, and what that taste is worth. | The idea-selection stage of automated research, isolated and measured — AIDE²'s front end, alone. | 🔮 3 | 🔮 2 | 🟡 Preprint |
 | [Recursive Autonomous Science through Self-Improving Agent Harnessing](https://arxiv.org/abs/2612.33746) | 2026-12-20 | Scientific discovery via automatically evolved harnesses that guide experimental design and predictive modeling, instead of hand-engineered pipelines. | Harness-RSI pointed at science itself: MatHarness's ambition generalised past materials. | 🔮 3 | 🔮 2 | 🟡 Preprint |
 | [MUSEA: Towards Sample-Efficient Recursive Self-Improvement in Algorithm Synthesis](https://arxiv.org/abs/2612.32345) | 2026-12-19 | LLM agents write, test and iteratively evolve executable algorithms, reusing what worked with sample-efficient bookkeeping. | The FunSearch/AlphaEvolve line with an efficiency focus — AI-for-AI on algorithms. | 🔮 3 | 🔮 2 | 🟡 Preprint |

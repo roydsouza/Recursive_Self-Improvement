@@ -1,7 +1,7 @@
 ---
 title: "Recursive Self-Improvement"
 type: dashboard
-updated: 2026-12-25
+updated: 2026-12-28
 cssclasses: [dashboard]
 ---
 
@@ -11,8 +11,8 @@ cssclasses: [dashboard]
 
 **The question of the decade:** what happens when AI systems get good enough to improve the next AI systems, and the improvements start to compound? This vault follows that question three ways: **the research**, **the race**, and **a lab of our own**.
 
-> [!summary] 📍 Where it stands: 2026-12-25
-> **AI now measurably speeds up AI research, and the labs have started to brake.** On 2026-12-10 Anthropic said an internal model crossed its threshold for automated AI R&D (though not full automation); it delayed its next big training run and piloted a 14-day "speed limit" on using a new model for capabilities work. OpenAI rated GPT-6.3 Astra and the partners-only GPT-Ada **High**, not Critical, for AI self-improvement, and an EU expert panel said RSI "cannot be ruled out". No fully autonomous loop has been shown: none of Anthropic's AI R&D workstreams is fully automated (all on [[News and Rumors]]). The [[Laboratory]] is still a blueprint, waiting on Roy's choice of a first experiment.
+> [!summary] 📍 Where it stands: 2026-12-28
+> **AI now measurably speeds up AI research, and the labs have started to brake.** On 2026-12-10 Anthropic said an internal model crossed its threshold for automated AI R&D (though not full automation); it delayed its next big training run and piloted a 14-day "speed limit" on using a new model for capabilities work. OpenAI rated GPT-6.3 Astra and the partners-only GPT-Ada **High**, not Critical, for AI self-improvement, and its 12-23 interim update now counts seven internal models in its capability index. FRI's forecasting panel raised its fully-automated-share forecast for end-2027 from 15% to 19%. No fully autonomous loop has been shown: none of Anthropic's AI R&D workstreams is fully automated (all on [[News and Rumors]]). The [[Laboratory]] is still a blueprint, waiting on Roy's choice of a first experiment.
 
 ## 🚀 Start here
 | If you have… | Go to |
@@ -39,6 +39,7 @@ cssclasses: [dashboard]
 - **[[Reading]]**: books and essays. New: **[[The Eureka Machine]]** by Richard Socher (2026), the manifesto behind the RSI company Recursive
 
 ## 📥 What's new
+- **2026-12-28:** Monday sweep: Incoming queue cleared (every queued row verified and dispositioned), [[News and Rumors]] (OpenAI's 12-23 interim capability-index update, FRI's 12-25 ensemble rise), [[Key Players]] (OpenAI row), and [[Research]]'s Automated AI Research page gained Multivac-RSI.
 - **2026-12-25:** December sweep: [[News and Rumors]] (thirteen confirmed items and one announced claim, 11-30 to 12-22), [[Key Players]] (new METR and public-body rows), and Minerva's update of [[ETAs and Forecasts]], [[Candidate Models]] and [[Citizen Scientists]] (31 Oct to 24 Dec).
 - **2026-12-07:** 📖 **[[Stories/Stories|Stories]]**, seven fact-checked chapters and an epilogue, and ❓ **[[Open Questions]]**.
 - **2026-12-02:** new primer **[[RSI in Plain English]]**; the hubs and reference pages now open with a short **In brief**.
