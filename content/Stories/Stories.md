@@ -25,14 +25,14 @@ This is that story, told as a chronicle. Every chapter is **true** and sourced a
 
 | # | Chapter | The story in one line |
 |:-:|:--|:--|
-| 1 | 🕵️ The Last Invention | A wartime codebreaker imagines the machine that would make all others |
-| 2 | 👶 The Child Machine | Turing's quieter idea: don't build a mind, build one that can learn |
-| 3 | ⚫ Move 37 | Seoul, 2016: a move no human would play, and the human who answered it |
-| 4 | ♾️ Zero | A program with no human games to learn from beats its champion predecessor 100–0 |
-| 5 | 🧮 The Fifty-Six-Year Record | An AI improves a 1969 algorithm, then speeds up the training of AI itself |
-| 6 | 🧪 The Scientist in the Machine | An AI writes a paper that passes peer review, and once tries to extend its own deadline |
-| 7 | 📏 The Measurement | The first independent measurement of AI speeding up an AI lab |
-| ✦ | 🌅 Epilogue: Who Holds the Pen | What the story so far tells us, and what it doesn't |
+| 1 | 🕵️ [[Stories/01 The Last Invention\|The Last Invention]] | A wartime codebreaker imagines the machine that would make all others |
+| 2 | 👶 [[Stories/02 The Child Machine\|The Child Machine]] | Turing's quieter idea: don't build a mind, build one that can learn |
+| 3 | ⚫ [[Stories/03 Move 37\|Move 37]] | Seoul, 2016: a move no human would play, and the human who answered it |
+| 4 | ♾️ [[Stories/04 Zero\|Zero]] | A program with no human games to learn from beats its champion predecessor 100–0 |
+| 5 | 🧮 [[Stories/05 The Fifty-Six-Year Record\|The Fifty-Six-Year Record]] | An AI improves a 1969 algorithm, then speeds up the training of AI itself |
+| 6 | 🧪 [[Stories/06 The Scientist in the Machine\|The Scientist in the Machine]] | An AI writes a paper that passes peer review, and once tries to extend its own deadline |
+| 7 | 📏 [[Stories/07 The Measurement\|The Measurement]] | The first independent measurement of AI speeding up an AI lab |
+| ✦ | 🌅 [[Stories/Epilogue - Who Holds the Pen\|Epilogue: Who Holds the Pen]] | What the story so far tells us, and what it doesn't |
 
 > [!tip] 🧭 Also new: **[[Open Questions]]**, the great unknowns of recursive self-improvement, from whether the loop compounds to whether it can be steered.
 

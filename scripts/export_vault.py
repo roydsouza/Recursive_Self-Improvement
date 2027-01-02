@@ -130,7 +130,8 @@ def unlink_missing(text: str, names: set[str]) -> str:
     another vault) -> plain text. Embeds (![[...]]) are left alone."""
     def repl(m: re.Match) -> str:
         target, label = m.group(1), m.group(2)
-        page = target.split("#", 1)[0].strip()
+        # In a table Obsidian escapes the pipe as "\|", so the target ends in a backslash.
+        page = target.rstrip("\\").split("#", 1)[0].strip()
         if not page or Path(page).name in names or page in names:
             return m.group(0)
         return label or Path(page).name
@@ -147,7 +148,7 @@ def transform(text: str) -> str:
     text = re.sub(r"\[([^\]]+)\]\(obsidian://[^)]*\)", r"\1", text)
     # Links to unpublished pages -> their label (or page name).
     pages = "|".join(map(re.escape, EXCLUDED_PAGES))
-    text = re.sub(rf"\[\[(?:{pages})(?:#[^]|]*)?\|([^]]+)\]\]", r"\1", text)
+    text = re.sub(rf"\[\[(?:{pages})(?:#[^]|\\]*)?\\?\|([^]]+)\]\]", r"\1", text)
     text = re.sub(rf"\[\[({pages})(?:#[^]|]*)?\]\]", r"\1", text)
     # Internal names for the assistants.
     text = re.sub(r"\b([Aa]) (Sibyl|Siren)\b",
@@ -155,7 +156,7 @@ def transform(text: str) -> str:
     text = re.sub(r"\b(Sibyl|Siren)s\b", "AI assistants", text)
     text = re.sub(r"\b(Sibyl|Siren)\b", "AI assistant", text)
     # The dashboard is the home page.
-    text = re.sub(rf"\[\[{re.escape(HUB)}(#[^]|]*)?\|", r"[[index\1|", text)
+    text = re.sub(rf"\[\[{re.escape(HUB)}(#[^]|\\]*)?(\\?)\|", r"[[index\1\2|", text)
     text = text.replace(f"[[{HUB}]]", f"[[index|{HUB}]]")
     return text
 
